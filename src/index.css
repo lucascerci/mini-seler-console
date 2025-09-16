@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App utility styles */
+:root {
+  --panel-width: 400px;
+}
+
+.slide-over-enter {
+  transform: translateX(100%);
+  opacity: 0;
+}
+.slide-over-enter-active {
+  transform: translateX(0);
+  opacity: 1;
+  transition: transform 200ms ease-out, opacity 200ms ease-out;
+}
+.slide-over-exit {
+  transform: translateX(0);
+  opacity: 1;
+}
+.slide-over-exit-active {
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 200ms ease-in, opacity 200ms ease-in;
+}
